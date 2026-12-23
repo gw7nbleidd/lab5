@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Книжная полка | JavaScript & DOM</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+<header>
+    <div class="header-inner">
+        <p class="eyebrow">ВАША МАЛЕНЬКАЯ БИБЛИОТЕКА</p>
+        <h1>Книжная полка</h1>
+        <p>Выбирайте истории, сохраняйте идеи и планируйте чтение.</p>
+    </div>
+</header>
+<main>
+    <nav aria-label="Разделы сайта">
+        <a href="#favorites">Избранное</a>
+        <a href="#genres">Жанры</a>
+        <a href="#featured">Книга дня</a>
+        <a href="#reading">Мой список</a>
+    </nav>
+    <div class="workspace">
+        <section id="favorites">
+            <div>
+                <span class="section-tag">01 / АКТИВНОСТЬ</span>
+                <h2>Книги в избранном</h2>
+                <p>Нажмите на кнопку, чтобы добавить книгу в свою коллекцию.</p>
+            </div>
+            <div class="counter-area">
+                <strong id="total" aria-live="polite">0</strong>
+                <button id="add-favorite" type="button">В избранное</button>
+            </div>
+        </section>
+
+        <section id="genres">
+            <div>
+                <span class="section-tag">02 / ПОИСК</span>
+                <h2>Найдите свой жанр</h2>
+                <label for="genre-search">Фильтр по названию</label>
+                <input id="genre-search" type="text" placeholder="Например, фантастика">
+            </div>
+            <div>
+                <ul id="genre-list">
+                    <li>Фантастика</li>
+                    <li>Детектив</li>
+                    <li>Роман</li>
+                    <li>Приключения</li>
+                    <li>Научная литература</li>
+                    <li>Фэнтези</li>
+                </ul>
+                <p id="no-genres" hidden>По вашему запросу ничего не найдено.</p>
+            </div>
+        </section>
+
+        <section id="featured" class="featured-section">
+            <div>
+                <span class="section-tag">03 / РЕКОМЕНДАЦИЯ</span>
+                <h2>Книга дня</h2>
+                <p>Карточка создаётся динамически средствами JavaScript.</p>
+            </div>
+            <div id="book-card"></div>
+        </section>
+
+        <section id="reading">
+            <div>
+                <span class="section-tag">04 / ПЛАНЫ</span>
+                <h2>Мой список чтения</h2>
+                <p>Добавляйте книги или другие задачи, чтобы ничего не забыть.</p>
+                <form id="reading-form">
+                    <label for="reading-entry">Что планируете прочитать?</label>
+                    <input id="reading-entry" type="text" placeholder="Название книги" required>
+                    <button type="submit">Добавить в список</button>
+                </form>
+            </div>
+            <div>
+                <ul id="reading-list"></ul>
+                <p id="empty-list">Список пока пуст. Самое время выбрать книгу!</p>
+            </div>
+        </section>
+    </div>
+</main>
+<footer>Книжная полка</footer>
+</body>
+</html>
